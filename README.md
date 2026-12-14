@@ -1,3 +1,5 @@
 # Hierarchic-EEGViz
 
-The documented code and technical appendix will be released soon.
+The documented code and an extended version will be released soon.
+
+[Appendix: appendix.pdf](appendix.pdf)
